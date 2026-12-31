@@ -2,6 +2,29 @@
 
 Minimal research-code and numerical-data archive accompanying the manuscript **Structure-Preserving PHS RBF-FD Methods for Schrödinger Equations**.
 
+## Citation
+
+If you use the code or numerical results from this repository, please cite the following paper:
+
+Guangming Yao and Zachary Diefendorf (2026). *Structure-Preserving PHS RBF-FD Methods for Schrödinger Equations*.
+arXiv:2611.24639.
+
+**Preprint:** https://arxiv.org/abs/2611.24639
+
+### BibTeX
+
+```bibtex
+@misc{yao2026structure,
+  author        = {Yao, Guangming and Diefendorf, Zachary},
+  title         = {Structure-Preserving PHS RBF-FD Methods
+                   for {Schr\"odinger} Equations},
+  year          = {2026},
+  eprint        = {2611.24639},
+  archivePrefix = {arXiv},
+  primaryClass  = {math.NA},
+  url           = {https://arxiv.org/abs/2611.24639}
+}
+```
 ## Included
 - `free_schrodinger/src/`: C++17 free-equation and higher-grid implementations.
 - `free_schrodinger/scripts/`: numerical checks and plotting scripts.
