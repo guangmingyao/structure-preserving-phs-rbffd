@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the associated paper."
+title: "Structure-Preserving PHS RBF-FD Methods for Schrödinger Equations"
+authors:
+  - family-names: Yao
+    given-names: Guangming
+  - family-names: Diefendorf
+    given-names: Zachary
+repository-code: "https://github.com/guangmingyao/structure-preserving-phs-rbffd"
+preferred-citation:
+  type: article
+  title: "Structure-Preserving PHS RBF-FD Methods for Schrödinger Equations"
+  authors:
+    - family-names: Yao
+      given-names: Guangming
+    - family-names: Diefendorf
+      given-names: Zachary
+  year: 2026
+  journal: "arXiv preprint arXiv:2611.24639"
+  url: "https://arxiv.org/abs/2611.24639"
